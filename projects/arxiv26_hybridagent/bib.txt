@@ -1,0 +1,9 @@
+@article{zou2026hybridagent,
+    title = {{Hybrid Reasoning Agents}},
+    author = {Jiaru Zou and Yunzhe Qi and Sirui Chen and Federico Bianchi and Shang Zhu and Pan Lu and Jingrui He and James Zou},
+    journal = {arXiv preprint arXiv:2610.18861},
+    eprint = {2610.18861},
+    archivePrefix = {arXiv},
+    url = {https://arxiv.org/abs/2610.18861},
+    year = {2026}
+}

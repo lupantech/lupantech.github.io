@@ -1,0 +1,9 @@
+@article{wang2026bioinsight,
+    title = {{BioInsight: Multi-Agent Orchestration for Interactive Biomedical Knowledge Discovery}},
+    author = {Jieyi Wang and Bingxuan Li and Nanyi Jiang and Desong Meng and Zirui Fan and Yuxin Guo and Jiayu Liu and Kunlun Zhu and Eddie Yang and Xiusi Chen and Pan Lu and Bingxin Zhao},
+    journal = {arXiv preprint arXiv:2606.20997},
+    eprint = {2606.20997},
+    archivePrefix = {arXiv},
+    url = {https://arxiv.org/abs/2606.20997},
+    year = {2026}
+}

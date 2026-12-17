@@ -1,0 +1,9 @@
+@article{ye2026simpletes,
+    title = {{Structured Scaling of AI Discovery Across Diverse Scientific Domains}},
+    author = {Haotian Ye and Haowei Lin and Jingyi Tang and Yizhen Luo and Rahul Thapa and Caiyin Yang and Chang Su and Rui Yang and Ruihua Liu and Rundao Li and Zeyu Li and Pengwei Sun and Chong Gao and Dachao Ding and Guangrong He and Miaolei Zhang and Lina Sun and Wenyang Wang and Yuchen Zhong and Zhuohao Shen and Puheng Li and Pan Lu and Bianxiao Cui and Di He and Jianzhu Ma and Junfeng Li and Hexi Baoyin and Yejin Choi and Stefano Ermon and Xiaowen Chu and Tongyang Li and Yuzhi Xu and James Zou},
+    journal = {arXiv preprint arXiv:2604.19341},
+    eprint = {2604.19341},
+    archivePrefix = {arXiv},
+    url = {https://arxiv.org/abs/2604.19341},
+    year = {2026}
+}

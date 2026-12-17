@@ -1,0 +1,8 @@
+@article{he2026devo,
+    title = {{Devo: A spatiotemporal world model of cell state across development and disease}},
+    author = {Siyu He and Yan Cui and Alia Alameri and Haotian Ye and Owen Queen and Pan Lu and Yasa Baig and Xiaoguang Zhu and Wenfei Sun and Zhi Huang and Eric Sun and Kam W. Leong and Xiaojie Qiu and Jingtian Zhou and Stephen R. Quake and James Zou},
+    journal = {bioRxiv},
+    doi = {10.64898/2026.12.13.773672},
+    url = {https://doi.org/10.64898/2026.12.13.773672},
+    year = {2026}
+}

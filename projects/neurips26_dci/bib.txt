@@ -1,0 +1,9 @@
+@inproceedings{li2026dci,
+    title = {{Beyond Semantic Similarity: Rethinking Retrieval for Agentic Search via Direct Corpus Interaction}},
+    author = {Zhuofeng Li and Haoxiang Zhang and Cong Wei and Pan Lu and Ping Nie and Yi Lu and Yuyang Bai and Shangbin Feng and Hangxiao Zhu and Ming Zhong and Yuyu Zhang and Jianwen Xie and Yejin Choi and James Zou and Jiawei Han and Wenhu Chen and Jimmy Lin and Dongfu Jiang and Yu Zhang},
+    booktitle = {Advances in Neural Information Processing Systems},
+    eprint = {2605.05242},
+    archivePrefix = {arXiv},
+    url = {https://arxiv.org/abs/2605.05242},
+    year = {2026}
+}

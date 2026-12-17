@@ -1,0 +1,9 @@
+@article{zhu2026natureswarm,
+    title = {{NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems}},
+    author = {Kunlun Zhu and Hongyi Du and Junyu Lu and Zhenhailong Wang and Cheng Qian and Zhongzhu Zhou and Malavika Venu and Xiangru Tang and Xiaomin Li and Pan Lu and Shang Zhu and Jiaxuan You and James Zou and Heng Ji and Gene Robinson},
+    journal = {arXiv preprint arXiv:2612.06455},
+    eprint = {2612.06455},
+    archivePrefix = {arXiv},
+    url = {https://arxiv.org/abs/2612.06455},
+    year = {2026}
+}

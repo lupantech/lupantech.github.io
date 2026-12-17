@@ -1,0 +1,9 @@
+@article{xu2026bvsr,
+    title = {{Blind Variation, Selective Retention: Improving Creative Idea Generation in AI Scientists}},
+    author = {Guowei Xu and Jiaru Zou and Mete Erdogan and Haotian Ye and Pan Lu and James Zou},
+    journal = {arXiv preprint arXiv:2611.12184},
+    eprint = {2611.12184},
+    archivePrefix = {arXiv},
+    url = {https://arxiv.org/abs/2611.12184},
+    year = {2026}
+}

@@ -39,6 +39,17 @@ img {
   border: 1px solid gainsboro;
 }
 
+/* Social badges include their own border. */
+.publication-item img[src^="https://img.shields.io/github/stars/"] {
+  border: 0;
+  vertical-align: middle;
+}
+
+.publication-item .reading-list-stars {
+  display: inline-block;
+  white-space: nowrap;
+}
+
 /* h3 header */
 h3 {
   padding-top: 80px;
@@ -137,4 +148,83 @@ h3 {
 /* Hide the hr separator after hidden publications */
 .publication-item.hidden + hr {
   display: none;
+}
+
+/* Stack the portrait and the main column on narrow screens. */
+@media (max-width: 991.98px) {
+  body {
+    float: none;
+    margin-left: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .navbar-collapse {
+    max-height: calc(100vh - 60px);
+    overflow-y: auto;
+  }
+
+  #div-image {
+    float: none;
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    padding: 24px 0 0;
+    text-align: center;
+  }
+
+  #div-image > img {
+    width: 144px;
+    height: auto;
+  }
+
+  #div-image br, #div-bio > .row > .col-md-12 > br:first-child {
+    display: none;
+  }
+
+  #div-image > div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px 14px;
+    margin-top: 16px;
+  }
+
+  #div-image .container {
+    display: flex;
+    justify-content: center;
+    padding-right: 30px;
+  }
+
+  #div-bio {
+    padding: 20px 0 0;
+  }
+
+  #div-news {
+    padding-top: 8px;
+  }
+
+  #showMoreBtn {
+    display: block;
+    margin: 0 auto;
+  }
+
+  .category-btn {
+    margin: 4px 2px;
+    padding: 7px 12px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .container ul {
+    padding-left: 22px;
+  }
+
+  .publication-item .col-md-3 {
+    margin-bottom: 12px;
+  }
+
+  .publication-item .img-fluid {
+    width: min(100%, 320px);
+  }
 }

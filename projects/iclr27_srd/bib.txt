@@ -1,0 +1,6 @@
+@inproceedings{zhang2027self,
+    title = {Self-Retrospection Distillation: Turning Post-hoc Experiences into Prior Foresight},
+    author = {Zhang, Haoxiang and Chen, Qinglin and Hayashi, Hiroaki and Li, Zhuofeng and Zhang, Siming and Zhang, Jiaxin and Chen, Jixuan and Wu, Fang and Lu, Pan and Savarese, Silvio and McAuley, Julian and Wu, Chien-Sheng},
+    booktitle = {International Conference on Learning Representations (ICLR)},
+    year = {2027}
+}

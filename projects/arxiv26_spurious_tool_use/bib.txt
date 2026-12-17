@@ -1,0 +1,9 @@
+@article{yang2026spurioustooluse,
+    title = {{Spurious Tool Use: When RL Agents Learn the Wrong Reason to Act}},
+    author = {Yiwei Yang and Haoxiang Zhang and Bingbing Wen and Yao Lu and Yuchen Wu and Lei Zhang and Julian McAuley and Pan Lu and Bill Howe},
+    journal = {arXiv preprint arXiv:2609.16268},
+    eprint = {2609.16268},
+    archivePrefix = {arXiv},
+    url = {https://arxiv.org/abs/2609.16268},
+    year = {2026}
+}

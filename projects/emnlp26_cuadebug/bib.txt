@@ -1,0 +1,28 @@
+@inproceedings{zhang-etal-2026-cuadebug,
+    title = "{CUAD}ebug: Diagnosing and Repairing Computer-Use Agent Failures",
+    author = "Zhang, Weijia  and
+      Zhu, Kunlun  and
+      Liu, Zeyi  and
+      Chen, Yinting  and
+      Ma, Tianyi  and
+      Liu, Jiateng  and
+      Zhang, Jiaxun  and
+      Li, Bingxuan  and
+      Lu, Pan  and
+      Tang, Xiangru  and
+      Ji, Heng  and
+      You, Jiaxuan",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Jessy  and
+      Elliott, Desmond",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.findings-emnlp.530/",
+    doi = "10.18653/2026.findings-emnlp.530",
+    pages = "11110--11135",
+    ISBN = "979-8-89176-462-0"
+}

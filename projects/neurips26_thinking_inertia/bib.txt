@@ -1,0 +1,9 @@
+@inproceedings{lei2026thinkinginertia,
+    title = {{Thinking Inertia: LLMs Keep Thinking When Told Not To}},
+    author = {Dianqiao Lei and Kevin Qinghong Lin and Pan Lu and Philip Torr and James Zou},
+    booktitle = {Advances in Neural Information Processing Systems},
+    eprint = {2610.11765},
+    archivePrefix = {arXiv},
+    url = {https://arxiv.org/abs/2610.11765},
+    year = {2026}
+}

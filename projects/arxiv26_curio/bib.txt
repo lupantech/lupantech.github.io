@@ -1,0 +1,9 @@
+@article{feng2026curio,
+    title = {{CURIO: Curiosity-Driven Test-Time Learning for Open-Ended Discovery}},
+    author = {Tao Feng and Fangxu Yu and Zijie Lei and Jiaru Zou and Changjiang Jiang and Yi Yan and Jiaxuan You and Pan Lu},
+    journal = {arXiv preprint arXiv:2610.04851},
+    eprint = {2610.04851},
+    archivePrefix = {arXiv},
+    url = {https://arxiv.org/abs/2610.04851},
+    year = {2026}
+}
